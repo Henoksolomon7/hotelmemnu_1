@@ -16,8 +16,7 @@ Just open `index.html` in a browser — everything runs offline using `localStor
 Open `admin.html`, log in with the default credentials:
 
 ```
-Username: admin
-Password: admin123
+
 ```
 
 > ⚠️ Change these credentials in production (see *Security rules* below).
